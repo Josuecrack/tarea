@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Tareas Cloud</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="cloud-icon">☁️</div>
+            <h1>Gestor de Tareas Cloud</h1>
+            <p>Aplicación sencilla implementada en la nube</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="card">
+
+            <h2>Agregar nueva tarea</h2>
+
+            <form id="taskForm">
+
+                <div class="input-group">
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="Escribe una tarea..."
+                        autocomplete="off"
+                        required
+                    >
+
+                    <button type="submit">
+                        + Agregar
+                    </button>
+                </div>
+
+            </form>
+
+        </section>
+
+        <section class="card">
+
+            <div class="task-header">
+                <div>
+                    <h2>Mis tareas</h2>
+                    <p id="taskCounter">0 tareas</p>
+                </div>
+
+                <select id="filterTasks">
+                    <option value="all">Todas</option>
+                    <option value="pending">Pendientes</option>
+                    <option value="completed">Completadas</option>
+                </select>
+            </div>
+
+            <div id="taskList" class="task-list">
+
+                <div id="emptyMessage" class="empty">
+                    <div>📋</div>
+                    <p>No hay tareas registradas</p>
+                    <span>Agrega una tarea para comenzar.</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="cloud-info">
+
+            <div class="info-item">
+                <span>☁️</span>
+                <div>
+                    <strong>Servicio Cloud</strong>
+                    <p>Aplicación desplegada en Vercel</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <span>⚡</span>
+                <div>
+                    <strong>Funcionamiento</strong>
+                    <p>Interacción mediante JavaScript</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <span>🔒</span>
+                <div>
+                    <strong>Acceso</strong>
+                    <p>Disponible desde un navegador web</p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Sistemas Distribuidos - Actividad #9</p>
+        <p>Implementación de un servicio cloud</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
